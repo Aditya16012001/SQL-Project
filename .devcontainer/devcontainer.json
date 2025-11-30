@@ -1,0 +1,11 @@
+{
+  "name": "SQLite Codespace",
+  "features": {
+    "ghcr.io/devcontainers/features/sqlite:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["qwtel.sqlite-viewer"]
+    }
+  }
+}
